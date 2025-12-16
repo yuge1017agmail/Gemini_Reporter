@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Immersive Voice Chat",
+  "description": "A voice-enabled chat interface using Gemini 2.5 for text generation and high-quality Text-to-Speech (TTS), offering an immersive conversational experience in Chinese and English.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
